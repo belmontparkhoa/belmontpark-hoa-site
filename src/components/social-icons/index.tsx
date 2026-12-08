@@ -1,11 +1,13 @@
 import {
   Mail,
   Github,
+  RSS
 } from './icons'
 
 const components = {
   mail: Mail,
   github: Github,
+  rss: RSS,
 }
 
 type SocialIconProps = {
