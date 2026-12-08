@@ -36,6 +36,7 @@ export default function RootLayout({
                 <div className="mb-3 flex space-x-4">
                 <SocialIcon href='mailto:bphoa.boise@gmail.com' kind="mail" />
                 <SocialIcon href='https://github.com/belmontparkhoa/belmontpark-hoa-site' kind="github" />
+                <SocialIcon href='https://www.belmontparkhoa.net/rss.xml' kind="rss" />
                 </div>
                 </div>
             </footer>
