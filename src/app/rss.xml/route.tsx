@@ -1,18 +1,16 @@
 import {Feed} from "feed";
 import { getAllUpdates} from "@/lib/updates"
 
-
-const feed = new Feed({
-    title: "Belmontpark HOA updates",
-    link: "https://www.belmontparkhoa.net",
-    description: "Website for the Belmontpark HOA",
-});
-
 export async function GET() {
-    const allposts = getAllUpdates()
+    const feed = new Feed({
+        title: "Belmontpark HOA updates",
+        link: "https://www.belmontparkhoa.net",
+        description: "Website for the Belmontpark HOA",
+    });
+    const allposts = await getAllUpdates()
     allposts.forEach((post) => {
         feed.addItem({
-            title: `${post._meta.title ?? ""}`,
+            title: `${post.title ?? ""}`,
             link: `https://www.belmontparkhoa.net/updates/${post._meta.path}`,
             date: new Date(`${post.publishedAt}`),
             description: `${post.summary}`,
